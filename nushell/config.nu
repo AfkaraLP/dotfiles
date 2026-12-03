@@ -1,1 +1,1 @@
-/nix/store/qzwwmcz9gggjsq5fqv830hd4h0xzkp2w-home-manager-files/.config/nushell/config.nu
+/nix/store/r1qb8qxihm83cyl5w28n76zqcp7z2db4-home-manager-files/.config/nushell/config.nu

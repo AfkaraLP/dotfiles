@@ -9,6 +9,8 @@ hl.window_rule({
 	scrolling_width = 1.0,
 })
 
+require("config/fl-studio")
+
 hl.layer_rule({ match = { namespace = "waybar" }, blur = true, ignore_alpha = 0.5 })
 hl.layer_rule({ match = { namespace = "launcher" }, blur = true, ignore_alpha = 0.5 })
 

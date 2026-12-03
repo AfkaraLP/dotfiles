@@ -82,15 +82,18 @@ hl.bind("SUPER + ALT + U", hl.dsp.window.move({ workspace = "e-1" }))
 hl.bind("SUPER + ALT + P", hl.dsp.window.move({ workspace = "e+1" }))
 
 -- Open specific site
-hl.bind("SUPER + ALT + C", hl.dsp.exec_cmd('firefox --new-window "chat.com"'))
-hl.bind("SUPER + ALT + Y", hl.dsp.exec_cmd('firefox --new-window "youtube.com"'))
-hl.bind("SUPER + ALT + N", hl.dsp.exec_cmd('firefox --new-window "search.nixos.org/packages"'))
+hl.bind("SUPER + ALT + C", hl.dsp.exec_cmd(string.format('%s --new-window "chat.com"', vars.browser)))
+hl.bind("SUPER + ALT + Y", hl.dsp.exec_cmd(string.format('%s --new-window "youtube.com"', vars.browser)))
+hl.bind("SUPER + ALT + N", hl.dsp.exec_cmd(string.format('%s --new-window "search.nixos.org/packages"', vars.browser)))
 
 -- Translate selection
 hl.bind(
 	"SUPER + ALT + T",
 	hl.dsp.exec_cmd(
-		'hyprctl dispatch sendshortcut "CTRL,C,"; firefox --new-window "https://translate.google.com/?sl=auto&tl=en&text=$(wl-paste)&op=translate"'
+		string.format(
+			'hyprctl dispatch sendshortcut "CTRL,C,"; %s --new-window "https://translate.google.com/?sl=auto&tl=en&text=$(wl-paste)&op=translate"',
+			vars.browser
+		)
 	)
 )
 

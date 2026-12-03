@@ -1,0 +1,1 @@
+/nix/store/r1qb8qxihm83cyl5w28n76zqcp7z2db4-home-manager-files/.config/hypr/config/fl-studio.lua
