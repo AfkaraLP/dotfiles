@@ -19,3 +19,11 @@ hl.permission(
 	"screencopy",
 	"allow"
 )
+
+-- Minecraft (Lunar 1.8.9 / LWJGL2 under XWayland) can't lock the pointer itself;
+-- fast flicks right escaped onto the second monitor. Confine it in the window.
+hl.window_rule({
+	name = "minecraft-confine-pointer",
+	match = { class = "^(Lunar Client.*|Minecraft.*)$" },
+	confine_pointer = true,
+})
